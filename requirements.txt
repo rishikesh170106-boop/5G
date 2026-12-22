@@ -1,0 +1,15 @@
+# Core scientific & simulation stack
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+seaborn==0.13.2
+
+# Deep learning & notebook runtime
+torch==2.14.1
+ipykernel==7.3.0
+
+# Optional: report builders (build_html_report.py / build_publication_pdf.py)
+markdown==3.10.2
+reportlab==5.0.1

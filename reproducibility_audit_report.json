@@ -1,0 +1,91 @@
+{
+  "audit_1_env": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python_version": "3.10.11",
+    "system_processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "numpy_version": "2.2.6",
+    "pandas_version": "2.3.3",
+    "scipy_version": "1.15.3",
+    "sklearn_version": "1.7.2",
+    "torch_version": "2.14.1+cpu",
+    "torch_cuda_available": false
+  },
+  "audit_2_data": {
+    "data_size": 805264,
+    "sha256": "bbe350b4ca2e9b888083607ea96db4e6217f8cd6347b4889cfeb85999479a956",
+    "epochs": 2016,
+    "cells": 3
+  },
+  "audit_3_pchip": {
+    "vol_coarse": 43025.21618019309,
+    "vol_fine": 43025.21618019309,
+    "rel_err_pct": 0.0
+  },
+  "audit_4_lindley": {
+    "max_imbalance_mb": 0.0
+  },
+  "audit_5_latency": {
+    "max_no_ctrl_lat": 126.15408422573384,
+    "max_prop_cell_lat": 29.451734794834323,
+    "max_prop_steer_lat": 66.7780463771721
+  },
+  "audit_6_pingpong": {
+    "pp_reactive": 30,
+    "pp_pandey": 26,
+    "pp_proposed": 0
+  },
+  "audit_7_benchmark": [
+    {
+      "Policy": "No Control",
+      "Pre_Cong_Hrs": "2.33 h",
+      "Post_Cong_Hrs": "2.33 h",
+      "FNR": "100.0%",
+      "FPR": "0.0%",
+      "Max_Lat_Cell": "126.15 ms",
+      "Max_Lat_Steer": "N/A",
+      "Max_PLR": "14.2060%",
+      "Ping_Pong": "0",
+      "Mean_Op_Cost": "8.78",
+      "Mean_Regret": "1.99"
+    },
+    {
+      "Policy": "Reactive 3GPP",
+      "Pre_Cong_Hrs": "2.33 h",
+      "Post_Cong_Hrs": "2.25 h",
+      "FNR": "96.4%",
+      "FPR": "1.4%",
+      "Max_Lat_Cell": "126.63 ms",
+      "Max_Lat_Steer": "126.63 ms",
+      "Max_PLR": "14.2169%",
+      "Ping_Pong": "30",
+      "Mean_Op_Cost": "9.03",
+      "Mean_Regret": "2.22"
+    },
+    {
+      "Policy": "Pandey et al. (2024)",
+      "Pre_Cong_Hrs": "2.33 h",
+      "Post_Cong_Hrs": "0.42 h",
+      "FNR": "14.3%",
+      "FPR": "0.1%",
+      "Max_Lat_Cell": "29.62 ms",
+      "Max_Lat_Steer": "66.94 ms",
+      "Max_PLR": "0.1709%",
+      "Ping_Pong": "26",
+      "Mean_Op_Cost": "7.31",
+      "Mean_Regret": "0.45"
+    },
+    {
+      "Policy": "Proposed ST-CoRe",
+      "Pre_Cong_Hrs": "2.33 h",
+      "Post_Cong_Hrs": "0.33 h",
+      "FNR": "10.7%",
+      "FPR": "2.8%",
+      "Max_Lat_Cell": "29.45 ms",
+      "Max_Lat_Steer": "66.78 ms",
+      "Max_PLR": "0.1792%",
+      "Ping_Pong": "0",
+      "Mean_Op_Cost": "8.19",
+      "Mean_Regret": "1.28"
+    }
+  ]
+}
